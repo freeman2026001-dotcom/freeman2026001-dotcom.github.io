@@ -1,0 +1,16 @@
+# {{ site.Title }}
+
+> {{ site.Params.description }}
+
+作者：{{ site.Params.author }}（软件工程师）。联系方式见关于页：{{ "about/" | absURL }}
+站点地址：{{ site.BaseURL }}
+
+## 文章
+{{ range where site.RegularPages "Section" "posts" }}
+- [{{ .Title }}]({{ .Permalink }})：{{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 160 }}{{ end }}（更新于 {{ .Lastmod.Format "2006-01-02" }}）
+{{- end }}
+
+## 其他页面
+- [关于]({{ "about/" | absURL }})
+- [全部文章归档]({{ "archives/" | absURL }})
+- [站点地图]({{ "sitemap.xml" | absURL }})

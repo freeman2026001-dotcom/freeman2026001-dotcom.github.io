@@ -4,8 +4,21 @@ date: 2026-11-30T22:30:00+08:00
 lastmod: 2026-12-02T14:30:00+08:00
 tags: ["数字基建", "Google", "PayPal", "Apple ID", "eSIM", "AI"]
 summary: "从一张银行卡开始，搭好 Google、PayPal、Apple ID 一整套账号。AI 订阅、美区 App、流媒体、海外付款，一套全搞定。"
+description: "海外数字基建全流程教程：用国内双币卡、美国手机号（Saily + XeSIM 或 Ultra PayGo）、美区 PayPal 打通 Google 改地区和美区 Apple ID，附注册网址、申请理由模板、推荐码与风险提示。"
+keywords: ["海外数字基建", "美区Apple ID注册", "美区PayPal注册", "Google改地区", "Google账号改美国", "美国手机号", "Saily美国号码", "XeSIM", "Ultra Mobile PayGo", "AI订阅"]
+faq:
+  - q: "没有美国手机号能注册美区 PayPal 和 Google 吗？"
+    a: "不建议。美国手机号是 Google、PayPal 等账号的验证入口，建议先准备一个可收短信的美国号码，低成本方案是 Saily 美国号码加 XeSIM 实体卡，作者自用的是 Ultra Mobile PayGo。"
+  - q: "Saily 美国号码能收 PayPal 验证码吗？"
+    a: "可以。有实测显示 Saily 美国号码能接收 PayPal、Google、Apple 的验证码，激活后需要开启数据漫游；但 OpenAI 等个别平台不支持这类号码。"
+  - q: "手机不支持 eSIM 怎么用 Saily？"
+    a: "可以用 XeSIM 这类 eSIM 实体卡：把 eSIM 下载到卡里，再插进手机卡槽使用，国行手机也能用。"
+  - q: "Google 账号怎么把地区改成美国？"
+    a: "先在 Google 付款中心添加美区 PayPal，再通过 policies.google.com/country-association-form 提交地区更改申请，选择美国并说明使用美国手机号和美区 PayPal，一般 24 到 48 小时以上处理，不要重复提交。"
+  - q: "美区 Apple ID 绑不上 PayPal 怎么办？"
+    a: "PayPal 需要先成功绑定银行卡才能绑 Apple ID。绑不上时可以用国内双币卡在美区 Apple 官网购买电子礼品卡，兑换到 Apple ID 充值使用。"
 cover:
-  image: "/images/covers/digital-infra.svg"
+  image: "/images/covers/digital-infra.png"
   alt: "海外数字基建：从 0 到 1 全流程"
   relative: false
 ---
@@ -163,6 +176,28 @@ AI、流媒体等订阅，优先在 App Store 内购买。万一账号被封，�
 - **出国旅行**：XeSIM + 流量 eSIM，落地即可上网，不用换卡
 
 各服务的价格和可用范围按地区不同，以官方说明为准。
+
+## 常见问题
+
+### 没有美国手机号能注册美区 PayPal 和 Google 吗？
+
+不建议。美国手机号是这些账号的验证入口，建议先准备好。低成本方案是 Saily 美国号码 + XeSIM，我自己用的是 Ultra Mobile PayGo。
+
+### Saily 美国号码能收 PayPal 验证码吗？
+
+可以。有实测显示能接收 PayPal、Google、Apple 的验证码，激活后记得开启数据漫游；但 OpenAI 等个别平台不支持这类号码。
+
+### 手机不支持 eSIM 怎么用 Saily？
+
+用 XeSIM 这类 eSIM 实体卡：把 eSIM 下载到卡里，再插进手机卡槽，国行手机也能用。
+
+### Google 账号怎么把地区改成美国？
+
+先在 Google 付款中心添加美区 PayPal，再到地区更改申请表选择美国、说明你使用美国手机号和美区 PayPal。处理一般需要 24–48 小时以上，不要重复提交。
+
+### 美区 Apple ID 绑不上 PayPal 怎么办？
+
+PayPal 要先成功绑卡才能绑 Apple ID。绑不上就用国内双币卡在美区 Apple 官网买电子礼品卡，兑换后充值使用。
 
 ## 风险提示（动手之前必看）
 

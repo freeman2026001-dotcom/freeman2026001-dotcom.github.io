@@ -19,6 +19,11 @@ enableRobotsTXT = true
   ShowBreadCrumbs = true
   comments = true
   DateFormat = "2006-01-02"
+  author = "Freeman"
+  keywords = ["海外数字基建", "美区Apple ID", "美区PayPal", "Google改地区", "美国手机号", "eSIM", "AI订阅", "个人博客"]
+  images = ["/images/covers/digital-infra.png"]
+  ShowLastMod = true
+  ShowRssButtonInSectionTermList = true
 
   [params.homeInfoParams]
     Title = "你好"
@@ -35,8 +40,19 @@ enableRobotsTXT = true
   [params.fuseOpts]
     keys = ["title", "summary", "content"]
 
+[outputFormats]
+  [outputFormats.llms]
+    mediaType = "text/plain"
+    baseName = "llms"
+    isPlainText = true
+    notAlternative = true
+
 [outputs]
-  home = ["HTML", "RSS", "JSON"]
+  home = ["HTML", "RSS", "JSON", "llms"]
+
+[sitemap]
+  changeFreq = "weekly"
+  priority = 0.5
 
 [menu]
   [[menu.main]]
