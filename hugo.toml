@@ -1,4 +1,4 @@
-baseURL = "https://freeman2026001-dotcom.github.io/"
+baseURL = "https://freeman2026001.github.io/"
 languageCode = "zh-cn"
 defaultContentLanguage = "zh"
 hasCJKLanguage = true
@@ -25,7 +25,7 @@ enableRobotsTXT = true
 
   [[params.socialIcons]]
     name = "github"
-    url = "https://github.com/freeman2026001-dotcom"
+    url = "https://github.com/freeman2026001"
 
   [params.fuseOpts]
     keys = ["title", "summary", "content"]
