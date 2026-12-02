@@ -27,6 +27,10 @@ enableRobotsTXT = true
     name = "github"
     url = "https://github.com/freeman2026001"
 
+  [[params.socialIcons]]
+    name = "email"
+    url = "mailto:freeman2026001@gmail.com"
+
   [params.fuseOpts]
     keys = ["title", "summary", "content"]
 
