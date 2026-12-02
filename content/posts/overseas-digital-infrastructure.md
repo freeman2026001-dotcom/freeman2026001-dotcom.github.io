@@ -1,7 +1,7 @@
 ---
 title: "海外数字基建：从 0 到 1 全流程"
 date: 2026-11-30T22:30:00+08:00
-lastmod: 2026-12-02T14:10:00+08:00
+lastmod: 2026-12-02T14:30:00+08:00
 tags: ["数字基建", "Google", "PayPal", "Apple ID", "eSIM", "AI"]
 summary: "从一张银行卡开始，搭好 Google、PayPal、Apple ID 一整套账号。AI 订阅、美区 App、流媒体、海外付款，一套全搞定。"
 ---
@@ -14,9 +14,9 @@ summary: "从一张银行卡开始，搭好 Google、PayPal、Apple ID 一整套
 
 | 步骤 | 做什么 | 要点 |
 | --- | --- | --- |
-| 1 | 准备银行卡 | 国内 Visa / Mastercard 双币卡 |
+| 1 | 准备银行卡 | 国内 Visa / Mastercard 双币卡，招行 Visa 亲测好用 |
 | 2 | 准备网络 | 稳定的美国节点，全程固定不换 |
-| 3 | 准备美国手机号 | 推荐 Saily 美国号码，月租低、可收短信 |
+| 3 | 准备美国手机号 | 推荐 Saily + XeSIM，成本低、可收短信 |
 | 3+ | 准备 eSIM 工具（按需） | XeSIM 让不支持 eSIM 的手机也能用 eSIM |
 | 4 | 注册 Google 账号 | 绑定美国号，地区暂时显示中国 |
 | 5 | 注册美区 PayPal | Google 邮箱 + 美国号，绑 Visa 卡 |
@@ -28,7 +28,11 @@ summary: "从一张银行卡开始，搭好 Google、PayPal、Apple ID 一整套
 
 ### ① 银行卡
 
-国内发行的 Visa 或 Mastercard 双币卡，确认已开通境外线上支付。后面 PayPal、退款都会用到它。
+国内发行的 Visa 或 Mastercard 双币卡，确认已开通境外线上支付。后面 PayPal、Google 付款、Apple 礼品卡和退款都会用到它。
+
+> **实战经验**：我用的是**招商银行 Visa 双币卡**，绑定美区 PayPal 和 Google 付款都很顺利，可以优先考虑。
+>
+> 如果你的卡绑 PayPal 被拒，不用死磕：Apple 这条线可以改用这张卡在美区 Apple 官网买礼品卡充值，照样能下载付费 App、订阅服务。但第 6 步 Google 改地区时就少了一个美区付款方式，申请理由里只能写美国手机号，通过率可能会低一些。
 
 ### ② 网络环境
 
@@ -38,9 +42,12 @@ summary: "从一张银行卡开始，搭好 Google、PayPal、Apple ID 一整套
 
 ### ③ 美国手机号
 
-这个号码是后面所有账号的验证入口，务必长期保号。推荐两种方案，**目前建议优先选 Saily**。
+这个号码是后面所有账号的验证入口，务必长期保号。推荐两种方案：
 
-#### 方案一（推荐）：Saily 美国号码
+- **低成本首选：Saily + XeSIM**。号码月租约 1 美元起，XeSIM 一次性购买，总成本最低。
+- **我自己用的：Ultra Mobile PayGo**。很稳，但现在京东上货少、价格偏高，新上手的朋友建议先用 Saily。
+
+#### 方案一（低成本首选）：Saily 美国号码
 
 - **是什么**：Nord Security（NordVPN 母公司）旗下的 eSIM 服务。2026 年 6 月起，除了旅行流量，还能在 App 里直接开通一个 **美国 +1 号码**。它是运营商的蜂窝号码，不是 Google Voice 那类网络虚拟号，接收短信验证码的通过率更高。
 - **费用**：号码按月订阅，月租约 1 美元起，具体以 App 内显示为准。如果只用来收验证码，通话短信套餐可以不买。
@@ -55,10 +62,10 @@ summary: "从一张银行卡开始，搭好 Google、PayPal、Apple ID 一整套
 - **视频教程**：YouTube 频道 Seven科技生活 的这期讲得很清楚，包括实测绑定美区 PayPal：
   [每月不到 1 美元，长期拥有纯正美国号码！实测完美绑定美区 PayPal](https://www.youtube.com/watch?v=_Q76kvPydQc)
 
-#### 方案二：Ultra Mobile PayGo 实体卡
+#### 方案二（作者自用）：Ultra Mobile PayGo 实体卡
 
 - **是什么**：美国运营商 Ultra Mobile 的低价预付费套餐，走 T-Mobile 网络。基础套餐每 30 天约 3 美元，含少量通话、短信和流量。
-- **怎么买**：可以在**京东搜索"Ultra PayGo"**购买实体卡。不过目前价格偏高，建议先用 Saily。
+- **怎么买**：可以在**京东搜索"Ultra PayGo"**购买实体卡。不过目前货少、价格偏高。
 - **官网**：<https://www.ultramobile.com/paygo>
 - **激活**：插卡后按卡套上的说明操作，或访问 <https://paygo.ultra.me/activate>。
 - **保号**：可在官网账户里开启自动续费（Auto Renew），按月从信用卡扣费，避免停机丢号。
@@ -118,6 +125,8 @@ summary: "从一张银行卡开始，搭好 Google、PayPal、Apple ID 一整套
 
 一般需要 24–48 小时甚至更久，结果会发到邮箱。**不要重复提交**，提交多次也不会更快。
 
+> 另外注意：Google Play 的国家/地区每 12 个月只能更改一次。改之前确认好资料，别来回切换。
+
 ## 第 7–8 步：Apple ID 与订阅付款
 
 ### ⑦ 注册美区 Apple ID
@@ -126,6 +135,8 @@ summary: "从一张银行卡开始，搭好 Google、PayPal、Apple ID 一整套
 - 用国内手机号 + Google 邮箱注册，地区选美国。
 - **需要买付费 App 时**（如 Shadowrocket）：先用礼品卡充值。可在美区 Apple 官网 <https://www.apple.com/shop/gift-cards> 用 Visa 卡购买，或找可靠的第三方礼品卡店。
 - **付款方式**：绑定美区 PayPal，操作时保持全局美国网络。
+  - **前提**：PayPal 里必须已经成功绑好银行卡，没绑卡的 PayPal 绑不上 Apple ID。
+  - **绑不上怎么办**：直接用国内双币卡在美区 Apple 官网买电子礼品卡，发到邮箱后兑换到 Apple ID 里，用多少充多少。
 
 ### ⑧ 订阅各类服务
 
