@@ -17,6 +17,7 @@ enableRobotsTXT = true
   ShowCodeCopyButtons = true
   ShowToc = true
   ShowBreadCrumbs = true
+  comments = true
   DateFormat = "2006-01-02"
 
   [params.homeInfoParams]
