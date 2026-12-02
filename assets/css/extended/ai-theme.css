@@ -1,0 +1,259 @@
+/* ===== AI-style theme on top of PaperMod ===== */
+
+:root {
+  --ai-indigo: #6366f1;
+  --ai-violet: #8b5cf6;
+  --ai-cyan: #06b6d4;
+  --ai-pink: #ec4899;
+  --ai-grad: linear-gradient(120deg, #6366f1 0%, #8b5cf6 45%, #06b6d4 100%);
+  --ai-glass: rgba(255, 255, 255, 0.72);
+  --ai-glass-border: rgba(99, 102, 241, 0.18);
+  --ai-glow: 0 10px 30px -12px rgba(99, 102, 241, 0.35);
+  --ai-net: url("/images/ai-net-light.svg");
+  --ai-bg-glows:
+    radial-gradient(900px 500px at 8% -10%, rgba(99, 102, 241, 0.16), transparent 60%),
+    radial-gradient(800px 500px at 100% 10%, rgba(6, 182, 212, 0.14), transparent 60%),
+    radial-gradient(700px 500px at 50% 110%, rgba(236, 72, 153, 0.10), transparent 60%);
+  --theme: #f6f7fc;
+  --entry: #ffffff;
+  --primary: #1e1b4b;
+  --secondary: #5b5f7a;
+  --tertiary: #e4e5f2;
+  --content: #23233a;
+  --border: #e2e3f0;
+  --radius: 14px;
+}
+
+:root[data-theme="dark"],
+body.dark {
+  --ai-glass: rgba(17, 22, 43, 0.62);
+  --ai-glass-border: rgba(139, 92, 246, 0.28);
+  --ai-glow: 0 10px 40px -12px rgba(139, 92, 246, 0.55);
+  --ai-net: url("/images/ai-net-dark.svg");
+  --ai-bg-glows:
+    radial-gradient(900px 520px at 5% -10%, rgba(99, 102, 241, 0.30), transparent 60%),
+    radial-gradient(800px 520px at 100% 5%, rgba(6, 182, 212, 0.22), transparent 60%),
+    radial-gradient(800px 600px at 50% 115%, rgba(236, 72, 153, 0.18), transparent 60%);
+  --theme: #0a0e1f;
+  --entry: #11162b;
+  --primary: #e8e8ff;
+  --secondary: #a3a8c7;
+  --tertiary: #2a3050;
+  --content: #d9dbf0;
+  --code-block-bg: #0d1226;
+  --code-bg: #1a2040;
+  --border: #252b4a;
+}
+
+/* Background: soft colour glows + neural network lines */
+body {
+  background-color: var(--theme);
+  background-image: var(--ai-bg-glows), var(--ai-net);
+  background-size: auto, auto, auto, 640px 640px;
+  background-attachment: fixed;
+}
+
+/* Header: gradient logo text and frosted bar */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: saturate(160%) blur(10px);
+  -webkit-backdrop-filter: saturate(160%) blur(10px);
+  background: color-mix(in srgb, var(--theme) 70%, transparent);
+  border-bottom: 1px solid var(--ai-glass-border);
+}
+
+.logo a {
+  background: var(--ai-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+#menu a:hover,
+#menu .active {
+  color: var(--ai-violet);
+}
+
+#menu .active {
+  border-bottom: 2px solid transparent;
+  border-image: var(--ai-grad) 1;
+}
+
+/* Home hero card */
+.home-info,
+.first-entry {
+  position: relative;
+  padding: 32px 28px;
+  border-radius: 20px;
+  background: var(--ai-glass);
+  border: 1px solid var(--ai-glass-border);
+  box-shadow: var(--ai-glow);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  overflow: hidden;
+}
+
+.home-info::before,
+.first-entry::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: var(--ai-grad);
+}
+
+.home-info .entry-header h1,
+.first-entry .entry-header h1 {
+  font-size: 40px;
+  background: var(--ai-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Post list cards */
+.post-entry {
+  border-radius: var(--radius);
+  background: var(--ai-glass);
+  border: 1px solid var(--ai-glass-border);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.post-entry:hover {
+  transform: translateY(-3px);
+  border-color: var(--ai-violet);
+  box-shadow: var(--ai-glow);
+}
+
+.entry-cover {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Single post */
+.post-title {
+  background: var(--ai-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.post-content h2 {
+  position: relative;
+  padding-bottom: 8px;
+}
+
+.post-content h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 56px;
+  height: 3px;
+  border-radius: 3px;
+  background: var(--ai-grad);
+}
+
+.post-content h3 {
+  color: var(--ai-violet);
+}
+
+.post-content a {
+  color: var(--ai-indigo);
+  box-shadow: 0 1px 0 rgba(99, 102, 241, 0.5);
+}
+
+:root[data-theme="dark"] .post-content a,
+body.dark .post-content a {
+  color: #7dd3fc;
+  box-shadow: 0 1px 0 rgba(125, 211, 252, 0.5);
+}
+
+.post-content blockquote {
+  border-inline-start: 4px solid var(--ai-violet);
+  background: color-mix(in srgb, var(--ai-violet) 8%, transparent);
+  border-radius: 0 10px 10px 0;
+  padding: 10px 16px;
+}
+
+.post-content table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.post-content table th {
+  background: color-mix(in srgb, var(--ai-indigo) 14%, transparent);
+}
+
+.post-content code {
+  border-radius: 6px;
+}
+
+.toc {
+  border-radius: var(--radius);
+  background: var(--ai-glass);
+  border: 1px solid var(--ai-glass-border);
+}
+
+/* Tags and buttons */
+.post-tags a,
+.terms-tags a {
+  border-radius: 999px;
+  border: 1px solid var(--ai-glass-border);
+  background: var(--ai-glass);
+}
+
+.post-tags a:hover,
+.terms-tags a:hover {
+  background: var(--ai-grad);
+  color: #fff;
+  border-color: transparent;
+}
+
+.pagination a,
+.top-link {
+  background: var(--ai-grad) !important;
+  color: #fff !important;
+}
+
+.top-link svg {
+  color: #fff;
+}
+
+.social-icons a svg {
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.social-icons a:hover svg {
+  color: var(--ai-violet);
+  transform: translateY(-2px);
+}
+
+/* Comments box */
+.giscus-comments {
+  padding: 20px;
+  border-radius: var(--radius);
+  background: var(--ai-glass);
+  border: 1px solid var(--ai-glass-border);
+}
+
+/* Selection */
+::selection {
+  background: rgba(139, 92, 246, 0.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .post-entry,
+  .social-icons a svg {
+    transition: none;
+  }
+  .post-entry:hover {
+    transform: none;
+  }
+}

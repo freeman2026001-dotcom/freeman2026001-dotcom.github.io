@@ -4,6 +4,10 @@ date: 2026-11-30T22:30:00+08:00
 lastmod: 2026-12-02T14:30:00+08:00
 tags: ["数字基建", "Google", "PayPal", "Apple ID", "eSIM", "AI"]
 summary: "从一张银行卡开始，搭好 Google、PayPal、Apple ID 一整套账号。AI 订阅、美区 App、流媒体、海外付款，一套全搞定。"
+cover:
+  image: "/images/covers/digital-infra.svg"
+  alt: "海外数字基建：从 0 到 1 全流程"
+  relative: false
 ---
 
 从一张银行卡开始，搭好 Google、PayPal、Apple ID 一整套账号。顺序很重要，建议对照操作，别跳步。

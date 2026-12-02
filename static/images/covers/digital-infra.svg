@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="海外数字基建封面：账号之间互相连接的网络示意">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0e1f"/>
+      <stop offset="0.55" stop-color="#151a3d"/>
+      <stop offset="1" stop-color="#0b2a3a"/>
+    </linearGradient>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="0.5" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.2" cy="0.15" r="0.6">
+      <stop offset="0" stop-color="#6366f1" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.85" cy="0.9" r="0.6">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7dd3fc" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect width="1200" height="630" fill="url(#glowA)"/>
+  <rect width="1200" height="630" fill="url(#glowB)"/>
+
+  <!-- globe -->
+  <g transform="translate(860 315)" fill="none" stroke="#7dd3fc" stroke-opacity="0.35" stroke-width="1.5">
+    <circle r="190"/>
+    <ellipse rx="190" ry="70"/>
+    <ellipse rx="190" ry="140"/>
+    <ellipse rx="70" ry="190"/>
+    <ellipse rx="140" ry="190"/>
+    <line x1="-190" y1="0" x2="190" y2="0"/>
+    <line x1="0" y1="-190" x2="0" y2="190"/>
+  </g>
+  <circle cx="860" cy="315" r="70" fill="url(#core)"/>
+
+  <!-- connections -->
+  <g stroke="url(#grad)" stroke-width="2.5" stroke-linecap="round" fill="none" opacity="0.9">
+    <path d="M860 315 L700 170"/>
+    <path d="M860 315 L1040 160"/>
+    <path d="M860 315 L1060 440"/>
+    <path d="M860 315 L690 470"/>
+    <path d="M700 170 L1040 160" stroke-dasharray="6 8" opacity="0.5"/>
+    <path d="M690 470 L1060 440" stroke-dasharray="6 8" opacity="0.5"/>
+  </g>
+
+  <!-- nodes -->
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" text-anchor="middle">
+    <g transform="translate(700 170)">
+      <rect x="-70" y="-24" width="140" height="48" rx="24" fill="#11162b" stroke="#8b5cf6" stroke-width="2"/>
+      <text y="7" fill="#e8e8ff">Google</text>
+    </g>
+    <g transform="translate(1040 160)">
+      <rect x="-70" y="-24" width="140" height="48" rx="24" fill="#11162b" stroke="#06b6d4" stroke-width="2"/>
+      <text y="7" fill="#e8e8ff">PayPal</text>
+    </g>
+    <g transform="translate(1060 440)">
+      <rect x="-70" y="-24" width="140" height="48" rx="24" fill="#11162b" stroke="#6366f1" stroke-width="2"/>
+      <text y="7" fill="#e8e8ff">Apple ID</text>
+    </g>
+    <g transform="translate(690 470)">
+      <rect x="-70" y="-24" width="140" height="48" rx="24" fill="#11162b" stroke="#ec4899" stroke-width="2"/>
+      <text y="7" fill="#e8e8ff">+1 eSIM</text>
+    </g>
+    <text x="860" y="322" fill="#ffffff" font-size="22" font-weight="800">AI</text>
+  </g>
+
+  <!-- title block -->
+  <g font-family="'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    <rect x="80" y="200" width="64" height="6" rx="3" fill="url(#grad)"/>
+    <text x="80" y="275" fill="#ffffff" font-size="60" font-weight="800">海外数字基建</text>
+    <text x="80" y="345" fill="#c7c9ff" font-size="34" font-weight="500">从 0 到 1 全流程</text>
+    <text x="80" y="410" fill="#8f95bd" font-size="20">银行卡 · 网络 · 美国号码 · Google · PayPal · Apple ID</text>
+  </g>
+</svg>
